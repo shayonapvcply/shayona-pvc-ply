@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shayona-pvc-ply.sppwork2026.workers.dev/sitemap.xml
