@@ -43,9 +43,11 @@ nav .main-header {
 /* -- menu --  */
 .menu-line-box {
     height: auto;
-    width: auto;
+    /* width: auto; */
+    width: 10vw;
     display: flex;
-    align-items: center;
+    /* align-items: center; */
+    align-items: end;
     justify-content: center;
     gap: 0.5vw;
     gap: 1.5vw;
